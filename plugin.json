@@ -1,5 +1,4 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "voiskey",
   "version": "1.0.0",
   "description": "Find meeting notes, transcripts, and action items from Voiskey.",
@@ -10,6 +9,7 @@
   "homepage": "https://www.voiskey.ai",
   "repository": "https://github.com/voiskey38-eng/voiskey-cursor-plugin",
   "license": "MIT",
+  "logo": "logo.png",
   "keywords": [
     "mcp",
     "notetaker",
@@ -17,5 +17,6 @@
     "transcripts",
     "productivity",
     "ai"
-  ]
+  ],
+  "mcpServers": "./mcp.json"
 }
