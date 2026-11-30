@@ -17,5 +17,6 @@
     "transcripts",
     "productivity",
     "ai"
-  ]
+  ],
+  "mcpServers": "./mcp.json"
 }
