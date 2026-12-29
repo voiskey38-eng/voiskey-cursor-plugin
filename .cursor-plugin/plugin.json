@@ -1,7 +1,7 @@
 {
   "name": "voiskey",
   "displayName": "Voiskey",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find meeting notes, transcripts, and action items from Voiskey.",
   "author": {
     "name": "Voiskey",
